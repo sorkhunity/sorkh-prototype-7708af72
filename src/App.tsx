@@ -1,22 +1,12 @@
+import React from 'react';
+import OrganizationServices from './components/OrganizationServices';
+
 export default function App() {
-  // Neutral loading skeleton — the real app replaces this on the first build.
   return (
-    <main className="min-h-screen bg-neutral-950 p-8" dir="rtl">
-      <div className="mx-auto w-full max-w-3xl space-y-4">
-        <p className="text-center text-sm text-neutral-400">
-          در حال ساخت اولین صفحه اپ شما…
-        </p>
-        <div className="space-y-4 animate-pulse">
-          <div className="h-8 w-1/3 rounded-lg bg-neutral-800" />
-          <div className="h-4 w-2/3 rounded bg-neutral-900" />
-          <div className="grid gap-4 sm:grid-cols-3">
-            <div className="h-28 rounded-xl bg-neutral-900" />
-            <div className="h-28 rounded-xl bg-neutral-900" />
-            <div className="h-28 rounded-xl bg-neutral-900" />
-          </div>
-          <div className="h-40 rounded-xl bg-neutral-900" />
-        </div>
-      </div>
-    </main>
+    <div className="min-h-dvh bg-[#0F172A] text-[#F1F5F9] flex flex-col items-center justify-center p-6">
+      <h1 className="text-3xl font-bold mb-4">آکادمی باروین (Barvin Academy)</h1>
+      <p className="mb-6 text-[#0EA5E9]">تبدیل ایده‌ها به نرم‌افزار بدون کدنویسی با روش Vibe Coding</p>
+      <OrganizationServices business="Barvin Academy Vibe Coding AI platform" />
+    </div>
   );
 }
