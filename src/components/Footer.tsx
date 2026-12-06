@@ -1,79 +1,66 @@
 import React from 'react';
-import { Sparkles, Heart, ShieldCheck, Mail, Phone, MapPin } from 'lucide-react';
+import { Sparkles, Heart, Shield, Globe, Award } from 'lucide-react';
 
-export const Footer: React.FC = () => {
+export function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#0F172A] text-[#F1F5F9]/80 py-12 px-4 sm:px-6">
-      <div className="mx-auto max-w-7xl grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="space-y-4">
-          <div className="flex items-center gap-2">
-            <div className="grid size-9 place-items-center rounded-xl bg-[#0EA5E9] text-white">
-              <Sparkles className="size-5" />
+    <footer className="bg-[#0F172A] border-t border-[#0EA5E9]/20 text-[#F1F5F9]/80 py-12 px-4 sm:px-6 lg:px-8 mt-auto">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div className="flex items-center gap-3 mb-4">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#0EA5E9] to-indigo-500 flex items-center justify-center text-white">
+              <Sparkles className="w-5 h-5" />
             </div>
-            <span className="text-lg font-bold text-white">باروین اکادمی</span>
+            <span className="text-lg font-bold text-white">آکادمی باروین</span>
           </div>
-          <p className="text-xs leading-6 text-[#F1F5F9]/70">
-            پلتفرم پیشروی آموزش Vibe Coding و ساخت نرم‌افزار بدون نیاز به دانش برنامه‌نویسی برای مدیران، بازاریابان و کارآفرینان.
+          <p className="text-sm text-[#F1F5F9]/70 leading-relaxed mb-4">
+            باروین (Barvin Academy) پلتفرم پیشرو آموزش Vibe Coding و ساخت نرم‌افزار با هوش مصنوعی برای کارآفرینان، مدیران بازاریابی و افراد بدون دانش برنامه‌نویسی.
           </p>
-          <div className="flex items-center gap-3 text-xs text-[#0EA5E9]">
-            <span className="inline-flex items-center gap-1"><ShieldCheck className="size-4" /> گواهینامه معتبر پایان دوره</span>
+          <div className="flex items-center gap-2 text-xs text-[#0EA5E9]">
+            <Shield className="w-4 h-4" />
+            <span>گواهی رسمی و تضمین یادگیری MVP</span>
           </div>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-white mb-4">دسترسی سریع</h3>
-          <ul className="space-y-2.5 text-xs">
-            <li><a href="#catalog" className="hover:text-[#0EA5E9] transition-colors">کاتالوگ دوره‌های Vibe Coding</a></li>
-            <li><a href="#sandbox" className="hover:text-[#0EA5E9] transition-colors">شبیه‌ساز پرامپت هوش مصنوعی</a></li>
-            <li><a href="#dashboard" className="hover:text-[#0EA5E9] transition-colors">داشبورد پیشرفت یادگیری سارا</a></li>
-            <li><a href="#pricing" className="hover:text-[#0EA5E9] transition-colors">پلن‌های اشتراک و قیمت‌گذاری</a></li>
+          <h3 className="text-sm font-bold text-white mb-4 uppercase tracking-wider border-b border-[#0EA5E9]/20 pb-2">دسته‌بندی دوره‌ها</h3>
+          <ul className="space-y-2 text-sm">
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">مبانی Vibe Coding</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">پرامپت‌نویسی پیشرفته مدیران</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">معماری دیتابیس ابری</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">ساخت اپلیکیشن بدون کد</li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-white mb-4">تماس و پشتیبانی</h3>
-          <ul className="space-y-3 text-xs text-[#F1F5F9]/70">
-            <li className="flex items-center gap-2">
-              <Mail className="size-4 text-[#0EA5E9]" />
-              <span>support@barvin.academy</span>
-            </li>
-            <li className="flex items-center gap-2">
-              <Phone className="size-4 text-[#0EA5E9]" />
-              <span>۰۲۱-۸۸۷۷۶۶۵۵ (پشتیبانی ۲۴ ساعته)</span>
-            </li>
-            <li className="flex items-center gap-2">
-              <MapPin className="size-4 text-[#0EA5E9]" />
-              <span>تهران، خیابان ولیعصر، برج فناوری باروین</span>
-            </li>
+          <h3 className="text-sm font-bold text-white mb-4 uppercase tracking-wider border-b border-[#0EA5E9]/20 pb-2">ابزارهای هوشمند</h3>
+          <ul className="space-y-2 text-sm">
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">شبیه‌ساز پرامپت هوش مصنوعی</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">تولیدکننده ساختار دیتابیس</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">ارزیاب آمادگی MVP</li>
+            <li className="hover:text-[#0EA5E9] transition-colors cursor-pointer">منتورینگ هوشمند باروین</li>
           </ul>
         </div>
 
-        <div className="rounded-2xl bg-white/5 border border-white/10 p-4">
-          <h3 className="text-sm font-semibold text-white mb-2">خبرنامه هوش مصنوعی</h3>
-          <p className="text-xs text-[#F1F5F9]/70 mb-3">آخرین تکنیک‌های Vibe Coding را هفتگی دریافت کنید.</p>
-          <form onSubmit={(e) => { e.preventDefault(); alert('با موفقیت در خبرنامه باروین ثبت‌نام شدید!'); }} className="space-y-2">
-            <input 
-              type="email" 
-              required 
-              placeholder="ایمیل شما..." 
-              className="w-full rounded-lg border border-white/20 bg-white/5 px-3 py-2 text-xs text-white placeholder-[#F1F5F9]/40 focus:border-[#0EA5E9] focus:outline-none"
-            />
-            <button 
-              type="submit" 
-              className="w-full rounded-lg bg-[#0EA5E9] py-2 text-xs font-medium text-white shadow-sm hover:bg-[#0EA5E9]/90 transition-colors"
-            >
-              عضویت در خبرنامه
-            </button>
-          </form>
+        <div>
+          <h3 className="text-sm font-bold text-white mb-4 uppercase tracking-wider border-b border-[#0EA5E9]/20 pb-2">پرسونای ویژه</h3>
+          <div className="bg-[#F1F5F9]/5 border border-[#0EA5E9]/20 p-3.5 rounded-xl">
+            <div className="flex items-center gap-2 text-xs text-white font-bold mb-1">
+              <Award className="w-4 h-4 text-[#0EA5E9]" />
+              <span>موفقیت مثل سارا</span>
+            </div>
+            <p className="text-xs text-[#F1F5F9]/70 leading-relaxed">
+              سارا (۳۰ ساله، مدیر بازاریابی) توانست در کمتر از ۲ هفته MVP استارتاپ خود را بدون خطی کدنویسی لانچ کند. شما هم می‌توانید!
+            </p>
+          </div>
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between text-xs text-[#F1F5F9]/60">
-        <p>© ۱۴۰۳ باروین اکادمی (Barvin Academy). تمامی حقوق محفوظ است.</p>
+      <div className="max-w-7xl mx-auto border-t border-[#0EA5E9]/10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[#F1F5F9]/50">
+        <p>© ۱۴۰۳ آکادمی باروین (Barvin Academy). تمامی حقوق محفوظ است.</p>
         <p className="flex items-center gap-1 mt-2 sm:mt-0">
-          طراحی‌شده با <Heart className="size-3.5 text-rose-500 fill-rose-500" /> برای توانمندسازی سارا و مدیران آینده.
+          ساخته شده با عشق و هوش مصنوعی برای خلق ایده‌های بزرگ <Heart className="w-3.5 h-3.5 text-rose-500 fill-rose-500" />
         </p>
       </div>
     </footer>
   );
-};
+}
