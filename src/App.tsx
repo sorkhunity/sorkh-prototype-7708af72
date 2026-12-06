@@ -88,7 +88,7 @@ export default function App() {
       const generated = `// خروجی تولید شده توسط هوش مصنوعی باروین برای پرامپت سارا:
 // پرامپت: "${newPromptText}"
 
-export default function App() {
+export function GeneratedComponent() {
   return (
     <div className="p-6 bg-slate-950 text-slate-100 rounded-2xl border border-sky-500/30 shadow-2xl">
       <h3 className="text-xl font-bold text-sky-400 mb-2">🚀 خروجی موفق Vibe Coding</h3>
