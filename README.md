@@ -1,2 +1,8 @@
-# sorkh-prototype-7708af72
-پلتفرم آموزش برنامه‌نویسی و ساخت محصولات — built with Sorkh.app
+# پلتفرم آموزش برنامه‌نویسی و ساخت محصولات
+
+Built with Sorkh.app Make.
+
+```
+npm install
+npm run dev
+```
