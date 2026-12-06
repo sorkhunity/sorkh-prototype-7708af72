@@ -85,10 +85,23 @@ export default function App() {
     setSandboxOutput('');
     setTimeout(() => {
       setIsGenerating(false);
-      const generated = \`// خروجی تولید شده توسط هوش مصنوعی باروین برای پرامپت سارا:\n// پرامپت: "\${newPromptText}"\n\nexport default function DynamicMVPComponent() {\n  return (\n    <div className="p-6 bg-slate-950 text-slate-100 rounded-2xl border border-sky-500/30 shadow-2xl">\n      <h3 className="text-xl font-bold text-sky-400 mb-2">🚀 خروجی موفق Vibe Coding</h3>\n      <p className=\"text-slate-300 text-sm mb-4\">این کامپوننت مستقیماً از توصیف متنی شما تولید شد.</p>\n      <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 text-xs font-mono text-emerald-400 overflow-x-auto">\n        {`<div>\\n  <header class='p-4 bg-sky-950/40'>محصول MVP سارا</header>\\n  <main class='p-6'>داده‌ها و فرانت‌اند متصل شدند!</main>\\n</div>`}\n      </div>\n    </div>\n  );\n}\`;
+      const generated = `// خروجی تولید شده توسط هوش مصنوعی باروین برای پرامپت سارا:
+// پرامپت: "${newPromptText}"
+
+export default function App() {
+  return (
+    <div className="p-6 bg-slate-950 text-slate-100 rounded-2xl border border-sky-500/30 shadow-2xl">
+      <h3 className="text-xl font-bold text-sky-400 mb-2">🚀 خروجی موفق Vibe Coding</h3>
+      <p className="text-slate-300 text-sm mb-4">این کامپوننت مستقیماً از توصیف متنی شما تولید شد.</p>
+      <div className="bg-slate-900 p-4 rounded-xl border border-slate-800 text-xs font-mono text-emerald-400 overflow-x-auto">
+        {`<div>\\n  <header class='p-4 bg-sky-950/40'>محصول MVP سارا</header>\\n  <main class='p-6'>داده‌ها و فرانت‌اند متصل شدند!</main>\\n</div>`}
+      </div>
+    </div>
+  );
+}`;
       setSandboxOutput(generated);
       const newItem: PromptItem = {
-        id: \`custom-\${Date.now()}\`,
+        id: `custom-${Date.now()}`,
         title: newPromptTitle.trim() || 'پرامپت سفارشی سارا',
         category: 'سفارشی هوش مصنوعی',
         prompt: newPromptText,
