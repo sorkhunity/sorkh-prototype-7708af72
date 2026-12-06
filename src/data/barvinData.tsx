@@ -1,3 +1,11 @@
+export type CourseLevel = "beginner" | "intermediate" | "advanced";
+
+export const COURSE_LEVEL_LABELS: Record<CourseLevel, string> = {
+  beginner: "مقدماتی",
+  intermediate: "متوسط",
+  advanced: "پیشرفته"
+};
+
 export type Course = {
   id: string;
   title: string;
@@ -7,7 +15,7 @@ export type Course = {
   lessonsCount: number;
   progress: number;
   coverImage: string;
-  level: "مقدماتی" | "متوسط" | "پیشرفته";
+  level: CourseLevel;
   description: string;
   instructor: string;
   rating: number;
@@ -48,7 +56,7 @@ export const COURSES: Course[] = [
     lessonsCount: 12,
     progress: 40,
     coverImage: "/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg",
-    level: "مقدماتی",
+    level: "beginner",
     description: "در این دوره ویژه مدیران و کارآفرینان مثل سارا، یاد می‌گیرید چطور ایده کسب‌وکار خود را در کمتر از ۲ هفته به یک محصول نرم‌افزاری کاملاً عملیاتی (MVP) تبدیل کنید.",
     instructor: "دکتر آریا باروین",
     rating: 4.9,
@@ -94,7 +102,7 @@ export const COURSES: Course[] = [
     lessonsCount: 10,
     progress: 0,
     coverImage: "/__l5e/assets-v1/37676bb5-fabf-42e6-97a0-a98cdbd1de16/prototype-workplace.jpg",
-    level: "متوسط",
+    level: "intermediate",
     description: "مختص مدیرانی که می‌خواهند بازاریابی محصول را با اتوماسیون هوشمند و پرامپت‌های دقیق منفجر کنند.",
     instructor: "سارا رضایی",
     rating: 4.8,
@@ -119,7 +127,7 @@ export const COURSES: Course[] = [
     lessonsCount: 8,
     progress: 0,
     coverImage: "/__l5e/assets-v1/1976ccb6-1d2e-4dd1-8031-88f332e16f8a/prototype-finance.jpg",
-    level: "پیشرفته",
+    level: "advanced",
     description: "چطور بدون یادگیری کوئری‌های پیچیده، ساختار داده‌های اپلیکیشن خود را امن و مقیاس‌پذیر بسازید.",
     instructor: "مهندس کامران وفایی",
     rating: 4.9,
